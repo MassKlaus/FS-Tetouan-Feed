@@ -1576,8 +1576,8 @@
    "title": "Listes des inscrits en deuxième année Masters 2026-2027",
    "date": "2026-10-26",
    "url": "https://fs.uae.ac.ma/actualite/94-Listes%20des%20inscrits%20en%20deuxi%C3%A8me%20ann%C3%A9e%20Masters%202026-2027",
-   "excerpt": "Actualisé le : 06/11/2026 N° Intitulé du Master 2ème Année 1 Biotechnologie et sciences de la santé (BSS) Consulter 2 Ingénierie en biotechnologie et gestion de l’environnement (IBGE) Consulter 3…",
-   "files": 18,
+   "excerpt": "Actualisé le : 04/12/2026 N° Intitulé du Master 2ème Année 1 Biotechnologie et sciences de la santé (BSS) Consulter * 2 Ingénierie en biotechnologie et gestion de l’environnement (IBGE) Consulter * 3…",
+   "files": 29,
    "thumb": {
     "file": "94-t.webp",
     "w": 640,
@@ -1585,24 +1585,24 @@
    },
    "gallery": [
     {
-     "file": "94-2.webp",
+     "file": "94-1.webp",
      "w": 800,
      "h": 450
     }
    ],
    "imgs": [
     {
-     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-10-26%2016_13_10_8e9cb6/diaporama_983893821e55.jpg",
-     "file": "94-2.webp",
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-04%2013_58_20/photo_94_2_8139968441f047a0.jpg",
+     "file": "94-1.webp",
      "w": 800,
      "h": 450
     }
    ],
-   "hash": "229d7dfb420cbbb835868b8f67aa35f23b2ed166",
+   "hash": "7f70da77e00d07cb87be4baca88d0c16684ae4e2",
    "deleted": false,
    "first_seen": "2026-10-26T17:39:14.070Z",
-   "updated_at": "2026-11-09T02:58:53.134Z",
-   "rev": 4
+   "updated_at": "2026-12-04T19:54:14.775Z",
+   "rev": 5
   },
   "97": {
    "id": 97,
@@ -1671,8 +1671,8 @@
    "rev": 4
   }
  },
- "last_checked": "2026-12-04T09:17:57.448Z",
- "last_changed": "2026-12-03T07:15:34.437Z",
+ "last_checked": "2026-12-04T19:54:14.775Z",
+ "last_changed": "2026-12-04T19:54:14.775Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
