@@ -1669,10 +1669,49 @@
    "first_seen": "2026-11-16T14:00:19.979Z",
    "updated_at": "2026-12-03T07:15:34.437Z",
    "rev": 4
+  },
+  "99": {
+   "id": 99,
+   "title": "Retrait des cartes d’étudiant – Tronc commun Mathématiques-Informatique (MI)",
+   "date": "2026-12-09",
+   "url": "https://fs.uae.ac.ma/actualite/99-Retrait%20des%20cartes%20d%E2%80%99%C3%A9tudiant%20%E2%80%93%20Tronc%20commun%20Math%C3%A9matiques-Informatique%20(MI)",
+   "excerpt": "",
+   "files": 0,
+   "thumb": {
+    "file": "99-t.webp",
+    "w": 640,
+    "h": 400
+   },
+   "gallery": [
+    {
+     "file": "99-2.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "imgs": [
+    {
+     "key": "data:0bf83f37db3dff06a9bda54b83a70b99d644d1cc",
+     "file": "99-1.webp",
+     "w": 800,
+     "h": 1131
+    },
+    {
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-09%2014_30_56_1f2212/diaporama_aee46d533d7a.jpg",
+     "file": "99-2.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "hash": "8a398983d7537841213ed63d1319ebc29e546988",
+   "deleted": false,
+   "first_seen": "2026-12-10T01:45:15.070Z",
+   "updated_at": "2026-12-10T01:45:15.070Z",
+   "rev": 1
   }
  },
- "last_checked": "2026-12-09T11:18:23.192Z",
- "last_changed": "2026-12-04T19:54:14.775Z",
+ "last_checked": "2026-12-10T01:45:15.070Z",
+ "last_changed": "2026-12-10T01:45:15.070Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
