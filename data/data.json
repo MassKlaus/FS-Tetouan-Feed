@@ -1632,7 +1632,7 @@
     }
    ],
    "hash": "b25dec1091539a2741ccb6e0c421494f3b3c54ad",
-   "deleted": false,
+   "deleted": true,
    "first_seen": "2026-11-11T14:29:29.255Z",
    "updated_at": "2026-11-11T14:29:29.255Z",
    "rev": 1
@@ -1687,6 +1687,11 @@
      "file": "99-2.webp",
      "w": 800,
      "h": 450
+    },
+    {
+     "file": "99-3.webp",
+     "w": 800,
+     "h": 450
     }
    ],
    "imgs": [
@@ -1697,21 +1702,93 @@
      "h": 1131
     },
     {
-     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-09%2014_30_56_1f2212/diaporama_aee46d533d7a.jpg",
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-10%2011_14_34/photo_99_2_4312060d0cd80ba7.png",
      "file": "99-2.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-10%2011_13_46/photo_99_3_490ad3ae7bad5caa.png",
+     "file": "99-3.webp",
      "w": 800,
      "h": 450
     }
    ],
-   "hash": "8a398983d7537841213ed63d1319ebc29e546988",
+   "hash": "d0f2e7b293996dbd339a2e2aa349f4238e578c2f",
    "deleted": false,
    "first_seen": "2026-12-10T01:45:15.070Z",
-   "updated_at": "2026-12-10T01:45:15.070Z",
+   "updated_at": "2026-12-10T21:22:11.616Z",
+   "rev": 2
+  },
+  "100": {
+   "id": 100,
+   "title": "Liste des inscrits et réinscrits en Doctorat 2026-2027",
+   "date": "2026-12-10",
+   "url": "https://fs.uae.ac.ma/actualite/100-Liste%20des%20inscrits%20et%20r%C3%A9inscrits%20en%20Doctorat%202026-2027",
+   "excerpt": "Liste des inscrits en première année du Doctorat de l'année universitaire 2026-2027 Liste des réinscrits en Doctorat de l'année universitaire 2026-2027",
+   "files": 2,
+   "thumb": {
+    "file": "100-t.webp",
+    "w": 640,
+    "h": 400
+   },
+   "gallery": [
+    {
+     "file": "100-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "imgs": [
+    {
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-10%2010_40_12_7b4fa5/diaporama_b055f8a86bd3.jpg",
+     "file": "100-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "hash": "c85724c368fce58e8941172d6917672991d6653f",
+   "deleted": false,
+   "first_seen": "2026-12-10T21:22:11.616Z",
+   "updated_at": "2026-12-10T21:22:11.616Z",
+   "rev": 1
+  },
+  "101": {
+   "id": 101,
+   "title": "Calendrier Provisoire des Contrôles Session Normale Automne 2026-2027",
+   "date": "2026-12-10",
+   "url": "https://fs.uae.ac.ma/actualite/101-Calendrier%20Provisoire%20des%20Contr%C3%B4les%20Session%20Normale%20Automne%202026-2027",
+   "excerpt": "Fillière MI MI-M MI-I PC PC-P PC-C BG BG-B BG-G",
+   "files": 6,
+   "thumb": {
+    "file": "101-t.webp",
+    "w": 640,
+    "h": 400
+   },
+   "gallery": [
+    {
+     "file": "101-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "imgs": [
+    {
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-10%2014_24_47_94fc00/diaporama_70a6aba163ca.jpg",
+     "file": "101-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "hash": "237af5856693e2637a30575cd5a7d6a41275f8c4",
+   "deleted": false,
+   "first_seen": "2026-12-10T21:22:11.616Z",
+   "updated_at": "2026-12-10T21:22:11.616Z",
    "rev": 1
   }
  },
- "last_checked": "2026-12-10T02:58:58.573Z",
- "last_changed": "2026-12-10T01:45:15.070Z",
+ "last_checked": "2026-12-10T21:22:11.616Z",
+ "last_changed": "2026-12-10T21:22:11.616Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
