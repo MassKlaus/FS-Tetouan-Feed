@@ -1573,11 +1573,11 @@
   },
   "94": {
    "id": 94,
-   "title": "Listes des inscrits en deuxième année Masters 2026-2027",
+   "title": "Listes des étudiants inscrits actualisée en masters S7 et S9 session automne  2026-2027",
    "date": "2026-10-26",
-   "url": "https://fs.uae.ac.ma/actualite/94-Listes%20des%20inscrits%20en%20deuxi%C3%A8me%20ann%C3%A9e%20Masters%202026-2027",
-   "excerpt": "Actualisé le : 04/12/2026 N° Intitulé du Master 2ème Année 1 Biotechnologie et sciences de la santé (BSS) Consulter * 2 Ingénierie en biotechnologie et gestion de l’environnement (IBGE) Consulter * 3…",
-   "files": 29,
+   "url": "https://fs.uae.ac.ma/actualite/94-Listes%20des%20%C3%A9tudiants%20inscrits%20actualis%C3%A9e%20en%20masters%20S7%20et%20S9%20session%20automne%20%202026-2027",
+   "excerpt": "* Actualisé le : 14/12/2026 N° Intitulé du Master 1ère Année * 2ème Année 1 Biotechnologie et sciences de la santé (BSS) Télécharger Consulter 2 Ingénierie en biotechnologie et gestion de…",
+   "files": 36,
    "thumb": {
     "file": "94-t.webp",
     "w": 640,
@@ -1592,17 +1592,17 @@
    ],
    "imgs": [
     {
-     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-04%2013_58_20/photo_94_2_8139968441f047a0.jpg",
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-14%2009_44_21/photo_94_2_68367d6a4eb896e1.jpg",
      "file": "94-1.webp",
      "w": 800,
      "h": 450
     }
    ],
-   "hash": "7f70da77e00d07cb87be4baca88d0c16684ae4e2",
+   "hash": "705e050453bc1aec29b429055d9561f0245440b0",
    "deleted": false,
    "first_seen": "2026-10-26T17:39:14.070Z",
-   "updated_at": "2026-12-04T19:54:14.775Z",
-   "rev": 5
+   "updated_at": "2026-12-14T10:59:27.874Z",
+   "rev": 6
   },
   "97": {
    "id": 97,
@@ -1787,8 +1787,8 @@
    "rev": 1
   }
  },
- "last_checked": "2026-12-13T21:31:44.226Z",
- "last_changed": "2026-12-10T21:22:11.616Z",
+ "last_checked": "2026-12-14T10:59:27.874Z",
+ "last_changed": "2026-12-14T10:59:27.874Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
