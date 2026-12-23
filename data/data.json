@@ -1755,10 +1755,10 @@
   },
   "101": {
    "id": 101,
-   "title": "Calendrier Provisoire des Contrôles Session Normale Automne 2026-2027",
+   "title": "Calendrier des Contrôles Session Normale Automne 2026-2027",
    "date": "2026-12-10",
-   "url": "https://fs.uae.ac.ma/actualite/101-Calendrier%20Provisoire%20des%20Contr%C3%B4les%20Session%20Normale%20Automne%202026-2027",
-   "excerpt": "Fillière MI MI-M MI-I PC PC-P PC-C BG BG-B BG-G",
+   "url": "https://fs.uae.ac.ma/actualite/101-Calendrier%20des%20Contr%C3%B4les%20Session%20Normale%20Automne%202026-2027",
+   "excerpt": "* Actualisé le : 23/12/2026 Fillières * MI MI-M MI-I PC PC-P PC-C BG BG-B BG-G",
    "files": 6,
    "thumb": {
     "file": "101-t.webp",
@@ -1774,21 +1774,21 @@
    ],
    "imgs": [
     {
-     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-10%2014_24_47_94fc00/diaporama_70a6aba163ca.jpg",
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-23%2011_11_14/photo_101_2_7e8b3bcd38baccdd.jpg",
      "file": "101-1.webp",
      "w": 800,
      "h": 450
     }
    ],
-   "hash": "237af5856693e2637a30575cd5a7d6a41275f8c4",
+   "hash": "98db86f1e95df45eb9022e9b404b26dd207ea298",
    "deleted": false,
    "first_seen": "2026-12-10T21:22:11.616Z",
-   "updated_at": "2026-12-10T21:22:11.616Z",
-   "rev": 1
+   "updated_at": "2026-12-23T12:42:15.696Z",
+   "rev": 2
   }
  },
- "last_checked": "2026-12-23T05:58:45.788Z",
- "last_changed": "2026-12-21T23:49:08.979Z",
+ "last_checked": "2026-12-23T12:42:15.696Z",
+ "last_changed": "2026-12-23T12:42:15.696Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
