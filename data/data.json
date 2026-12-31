@@ -1785,10 +1785,43 @@
    "first_seen": "2026-12-10T21:22:11.616Z",
    "updated_at": "2026-12-23T12:42:15.696Z",
    "rev": 2
+  },
+  "102": {
+   "id": 102,
+   "title": "Listes des étudiants convoqués aux contrôles de la Session Normale d’Automne 2026-2027",
+   "date": "2026-12-31",
+   "url": "https://fs.uae.ac.ma/actualite/102-Listes%20des%20%C3%A9tudiants%20convoqu%C3%A9s%20aux%20contr%C3%B4les%20de%20la%20Session%20Normale%20d%E2%80%99Automne%202026-2027",
+   "excerpt": "Le : 30/12/2026 S1 S3 S5 MI MI-1 MI-M3 MI-I3 MA-5 MMS-5 IIDL-5 BG BG-1 BG-B3 BG-G3 BSE-5 BSS-5 IEE-5 PC PC-1 PC-C3 PC-P3 EL-5 IME-5 PA-5 CA-5 CACQ-5",
+   "files": 20,
+   "thumb": {
+    "file": "102-t.webp",
+    "w": 640,
+    "h": 400
+   },
+   "gallery": [
+    {
+     "file": "102-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "imgs": [
+    {
+     "key": "https://fs.uae.ac.ma/panel/admin/Actualites/2026-12-31%2010_27_24_cd1f07/diaporama_d41f095e87c3.jpg",
+     "file": "102-1.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "hash": "8a254a6510b1a3b06ac3e42135d4c58572d61cc6",
+   "deleted": false,
+   "first_seen": "2026-12-31T13:29:32.938Z",
+   "updated_at": "2026-12-31T13:29:32.938Z",
+   "rev": 1
   }
  },
- "last_checked": "2026-12-31T06:17:49.210Z",
- "last_changed": "2026-12-23T12:42:15.696Z",
+ "last_checked": "2026-12-31T13:29:32.938Z",
+ "last_changed": "2026-12-31T13:29:32.938Z",
  "ignored_images": [
   "data:3ca18a245fa17ba7cfec31c3fbaac34ba16049ac",
   "data:73adc6b2f208d0ec767bcd8f7544f107052dfee7",
